@@ -1,0 +1,3 @@
+/* Original candidate design tokens. Brand primitives from STOXRA editor guide. */
+:root,.sde {--purple:#6e37ee;--orange:#ff793d;--ink:#211b2b;--canvas:#f8f7fb;--panel:#fff;--muted:#60586c;--border:#d9d2e4;--profit:#146c43;--loss:#a62633;--accent:#6e37ee;--on-accent:#fff;--radius:18px;--space:clamp(1rem,3vw,2.4rem);color:var(--ink);background:var(--canvas);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.55;color-scheme:light}
+.sde[data-theme=dark]{--ink:#f4f4f5;--canvas:#09090d;--panel:#19191e;--muted:#bcb6c9;--border:#45404d;--profit:#79dca5;--loss:#ff9b9e;--accent:#bfa7ff;--on-accent:#211b2b;color-scheme:dark}

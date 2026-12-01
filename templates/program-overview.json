@@ -1,0 +1,15 @@
+{
+  "id": "program-overview",
+  "title": "Program overview",
+  "reference_inspiration": "FundedNext",
+  "hero": "cinema",
+  "theme": "dark",
+  "sections": [
+    "timeline",
+    "comparison-table",
+    "checklist",
+    "faq"
+  ],
+  "demo_title": "Know the rules before you choose",
+  "demo_description": "A premium journey layout for a fictional learning program, not a funded account offer."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "onboarding",
+  "title": "Onboarding tutorial",
+  "reference_inspiration": "Upstox / Dhan",
+  "hero": "center",
+  "theme": "light",
+  "sections": [
+    "timeline",
+    "checklist",
+    "feature-grid",
+    "next-step"
+  ],
+  "demo_title": "Learn one step at a time",
+  "demo_description": "A self-paced guide with a checklist and no automatic enrollment."
+}

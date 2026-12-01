@@ -1,0 +1,15 @@
+{
+  "id": "risk-workshop",
+  "title": "Risk workshop",
+  "reference_inspiration": "Dhan / Groww",
+  "hero": "editorial",
+  "theme": "light",
+  "sections": [
+    "risk",
+    "split-content",
+    "checklist",
+    "faq"
+  ],
+  "demo_title": "Start with the downside",
+  "demo_description": "A practical worksheet for understanding modeled loss and exposure."
+}

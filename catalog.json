@@ -1,0 +1,851 @@
+{
+  "version": "0.1.0",
+  "license": "MIT (proposed; review before publishing)",
+  "entries": [
+    {
+      "id": "learning-guide",
+      "category": "template",
+      "title": "Learning guide",
+      "source": "templates/learning-guide.json",
+      "preview": "dist/learning-guide.html",
+      "inspiration": "Groww",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "product-landing",
+      "category": "template",
+      "title": "Product landing",
+      "source": "templates/product-landing.json",
+      "preview": "dist/product-landing.html",
+      "inspiration": "Upstox",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "market-workspace",
+      "category": "template",
+      "title": "Market workspace",
+      "source": "templates/market-workspace.json",
+      "preview": "dist/market-workspace.html",
+      "inspiration": "TradingView",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "strategy-studio",
+      "category": "template",
+      "title": "Options strategy studio",
+      "source": "templates/strategy-studio.json",
+      "preview": "dist/strategy-studio.html",
+      "inspiration": "Dhan",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "program-overview",
+      "category": "template",
+      "title": "Program overview",
+      "source": "templates/program-overview.json",
+      "preview": "dist/program-overview.html",
+      "inspiration": "FundedNext",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "pricing-comparison",
+      "category": "template",
+      "title": "Pricing comparison",
+      "source": "templates/pricing-comparison.json",
+      "preview": "dist/pricing-comparison.html",
+      "inspiration": "Upstox / FundedNext",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "risk-workshop",
+      "category": "template",
+      "title": "Risk workshop",
+      "source": "templates/risk-workshop.json",
+      "preview": "dist/risk-workshop.html",
+      "inspiration": "Dhan / Groww",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "scrollytelling",
+      "category": "template",
+      "title": "Scrollytelling",
+      "source": "templates/scrollytelling.json",
+      "preview": "dist/scrollytelling.html",
+      "inspiration": "Cross-platform",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "onboarding",
+      "category": "template",
+      "title": "Onboarding tutorial",
+      "source": "templates/onboarding.json",
+      "preview": "dist/onboarding.html",
+      "inspiration": "Upstox / Dhan",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "calculator-hub",
+      "category": "template",
+      "title": "Calculator hub",
+      "source": "templates/calculator-hub.json",
+      "preview": "dist/calculator-hub.html",
+      "inspiration": "Groww",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "M001",
+        "R001",
+        "R002",
+        "R003",
+        "R005",
+        "R006",
+        "R007"
+      ]
+    },
+    {
+      "id": "feature-grid",
+      "category": "component",
+      "title": "Feature Grid",
+      "source": "components/feature-grid.html",
+      "preview": "dist/demo-feature-grid.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "bento-features",
+      "category": "component",
+      "title": "Bento Features",
+      "source": "components/bento-features.html",
+      "preview": "dist/demo-bento-features.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "timeline",
+      "category": "component",
+      "title": "Timeline",
+      "source": "components/timeline.html",
+      "preview": "dist/demo-timeline.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "faq",
+      "category": "component",
+      "title": "Faq",
+      "source": "components/faq.html",
+      "preview": "dist/demo-faq.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "comparison-table",
+      "category": "component",
+      "title": "Comparison Table",
+      "source": "components/comparison-table.html",
+      "preview": "dist/demo-comparison-table.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "risk-note",
+      "category": "component",
+      "title": "Risk Note",
+      "source": "components/risk-note.html",
+      "preview": "dist/demo-risk-note.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "next-step",
+      "category": "component",
+      "title": "Next Step",
+      "source": "components/next-step.html",
+      "preview": "dist/demo-next-step.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "price-replay",
+      "category": "component",
+      "title": "Price Replay",
+      "source": "components/price-replay.html",
+      "preview": "dist/demo-price-replay.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "split-content",
+      "category": "component",
+      "title": "Split Content",
+      "source": "components/split-content.html",
+      "preview": "dist/demo-split-content.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "metrics",
+      "category": "component",
+      "title": "Metrics",
+      "source": "components/metrics.html",
+      "preview": "dist/demo-metrics.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "checklist",
+      "category": "component",
+      "title": "Checklist",
+      "source": "components/checklist.html",
+      "preview": "dist/demo-checklist.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "toc",
+      "category": "component",
+      "title": "Toc",
+      "source": "components/toc.html",
+      "preview": "dist/demo-toc.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "line-chart",
+      "category": "chart",
+      "title": "Line Chart",
+      "source": "financial/line-chart.html",
+      "preview": "dist/demo-line-chart.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "candlestick-chart",
+      "category": "chart",
+      "title": "Candlestick Chart",
+      "source": "financial/candlestick-chart.html",
+      "preview": "dist/demo-candlestick-chart.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "heatmap",
+      "category": "chart",
+      "title": "Heatmap",
+      "source": "financial/heatmap.html",
+      "preview": "dist/demo-heatmap.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "risk",
+      "category": "calculator",
+      "title": "Risk",
+      "source": "financial/risk.html",
+      "preview": "dist/demo-risk.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "payoff",
+      "category": "calculator",
+      "title": "Payoff",
+      "source": "financial/payoff.html",
+      "preview": "dist/demo-payoff.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "compound",
+      "category": "calculator",
+      "title": "Compound",
+      "source": "financial/compound.html",
+      "preview": "dist/demo-compound.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "cost",
+      "category": "calculator",
+      "title": "Cost",
+      "source": "financial/cost.html",
+      "preview": "dist/demo-cost.html",
+      "dependencies": [
+        "design-system/tokens.css",
+        "design-system/base.css",
+        "tools/runtime.js",
+        "financial/math.js",
+        "animations/effects.js"
+      ],
+      "skill_roles": [
+        "R002",
+        "R003",
+        "R004",
+        "S006"
+      ]
+    },
+    {
+      "id": "fade-up",
+      "category": "animation",
+      "title": "Fade Up",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "fade-up",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "fade-in",
+      "category": "animation",
+      "title": "Fade In",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "fade-in",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "slide-left",
+      "category": "animation",
+      "title": "Slide Left",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "slide-left",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "slide-right",
+      "category": "animation",
+      "title": "Slide Right",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "slide-right",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "scale-pop",
+      "category": "animation",
+      "title": "Scale Pop",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "scale-pop",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "flip-y",
+      "category": "animation",
+      "title": "Flip Y",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "flip-y",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "flip-x",
+      "category": "animation",
+      "title": "Flip X",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "flip-x",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "float",
+      "category": "animation",
+      "title": "Float",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "float",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "underline",
+      "category": "animation",
+      "title": "Underline",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "underline",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "mask-reveal",
+      "category": "animation",
+      "title": "Mask Reveal",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "mask-reveal",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "border-glow",
+      "category": "animation",
+      "title": "Border Glow",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "border-glow",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "gradient-shift",
+      "category": "animation",
+      "title": "Gradient Shift",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "gradient-shift",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "rotate-in",
+      "category": "animation",
+      "title": "Rotate In",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "rotate-in",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "soft-focus",
+      "category": "animation",
+      "title": "Soft Focus",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "soft-focus",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    },
+    {
+      "id": "skew-reveal",
+      "category": "animation",
+      "title": "Skew Reveal",
+      "source": "animations/effects.js",
+      "preview": "dist/motion-lab.html",
+      "preview_target": "skew-reveal",
+      "dependencies": [
+        "tools/runtime.js"
+      ],
+      "skill_roles": [
+        "R004",
+        "R002"
+      ]
+    }
+  ]
+}

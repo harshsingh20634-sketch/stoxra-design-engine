@@ -1,0 +1,15 @@
+{
+  "id": "market-workspace",
+  "title": "Market workspace",
+  "reference_inspiration": "TradingView",
+  "hero": "split",
+  "theme": "dark",
+  "sections": [
+    "metrics",
+    "candlestick-chart",
+    "heatmap",
+    "price-replay"
+  ],
+  "demo_title": "Explore a fictional market",
+  "demo_description": "An analytical workspace with labeled charts and a heatmap."
+}

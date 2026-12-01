@@ -1,0 +1,15 @@
+{
+  "id": "scrollytelling",
+  "title": "Scrollytelling",
+  "reference_inspiration": "Cross-platform",
+  "hero": "editorial",
+  "theme": "dark",
+  "sections": [
+    "split-content",
+    "price-replay",
+    "timeline",
+    "faq"
+  ],
+  "demo_title": "From idea to evidence",
+  "demo_description": "A paced narrative with a sticky supporting diagram and normal scrolling."
+}

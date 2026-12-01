@@ -1,0 +1,16 @@
+{
+  "id": "calculator-hub",
+  "title": "Calculator hub",
+  "reference_inspiration": "Groww",
+  "hero": "center",
+  "theme": "light",
+  "sections": [
+    "compound",
+    "risk",
+    "payoff",
+    "cost",
+    "faq"
+  ],
+  "demo_title": "Choose the right learning tool",
+  "demo_description": "Four educational calculators with explicit assumptions."
+}

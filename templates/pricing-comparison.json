@@ -1,0 +1,15 @@
+{
+  "id": "pricing-comparison",
+  "title": "Pricing comparison",
+  "reference_inspiration": "Upstox / FundedNext",
+  "hero": "center",
+  "theme": "light",
+  "sections": [
+    "comparison-table",
+    "cost",
+    "risk-note",
+    "faq"
+  ],
+  "demo_title": "Compare the complete cost",
+  "demo_description": "A transparent pricing design with fictional charges and equal evaluation criteria."
+}

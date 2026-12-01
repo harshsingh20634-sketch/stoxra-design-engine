@@ -1,0 +1,15 @@
+{
+  "id": "strategy-studio",
+  "title": "Options strategy studio",
+  "reference_inspiration": "Dhan",
+  "hero": "split",
+  "theme": "light",
+  "sections": [
+    "payoff",
+    "comparison-table",
+    "risk-note",
+    "faq"
+  ],
+  "demo_title": "Model the payoff before you act",
+  "demo_description": "Explore a hypothetical spread under clearly stated assumptions."
+}

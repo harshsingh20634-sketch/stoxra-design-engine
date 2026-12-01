@@ -1,0 +1,15 @@
+{
+  "id": "product-landing",
+  "title": "Product landing",
+  "reference_inspiration": "Upstox",
+  "hero": "cinema",
+  "theme": "light",
+  "sections": [
+    "bento-features",
+    "timeline",
+    "next-step",
+    "faq"
+  ],
+  "demo_title": "See the workflow clearly",
+  "demo_description": "An original product presentation skeleton, with no unverified product claims."
+}

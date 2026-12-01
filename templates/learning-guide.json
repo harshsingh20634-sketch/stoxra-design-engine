@@ -1,0 +1,15 @@
+{
+  "id": "learning-guide",
+  "title": "Learning guide",
+  "reference_inspiration": "Groww",
+  "hero": "editorial",
+  "theme": "light",
+  "sections": [
+    "toc",
+    "split-content",
+    "compound",
+    "faq"
+  ],
+  "demo_title": "Understand compounding",
+  "demo_description": "A plain-language guide with a practical example."
+}
