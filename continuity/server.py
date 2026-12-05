@@ -1,5 +1,6 @@
 """Private continuity workspace. Run the API and worker as separate processes."""
 import argparse
+import asyncio
 import base64
 import hmac
 import json
@@ -11,6 +12,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from wsgiref.simple_server import make_server
 
+from .blog_manager import list_pages, validate_connection
 from .workspace import DAILY_ATTEMPTS, Conflict, Workspace, assemble
 
 HERE = Path(__file__).resolve().parent
@@ -32,6 +34,9 @@ class Configuration:
             for user, token in self.users.items()
         ) or len(set(self.users.values())) != len(self.users):
             raise ValueError("Configure distinct bearer tokens of at least 32 characters per user")
+        self.blog_manager = json.loads(os.environ.get("STOXRA_BLOG_MANAGER", "{}"))
+        for connection in self.blog_manager.values():
+            validate_connection(connection)
         self.models = json.loads(os.environ["STOXRA_MODELS"])
         for name, limits in self.models.items():
             if not name or not 2048 <= limits["input_budget"] <= limits["window"] - limits["output"]:
@@ -153,7 +158,8 @@ def application(config):
         if method == "GET" and operation == "state":
             return {"turns": db.turns(project), "memory": db.memory(project),
                     "events": db.events(project), "daily_attempt_limit": DAILY_ATTEMPTS,
-                    "artifacts": db.artifacts(project), "approvals": db.approvals(project)}
+                    "artifacts": db.artifacts(project), "approvals": db.approvals(project),
+                    "blog_manager_enabled": project in getattr(config, "blog_manager", {})}
         if method != "POST":
             raise KeyError("Route")
         length = int(env.get("CONTENT_LENGTH") or 0)
@@ -162,6 +168,17 @@ def application(config):
         data = json.loads(env["wsgi.input"].read(length))
         if not isinstance(data, dict):
             raise ValueError("Expected JSON object")
+        if operation == "blog-manager":
+            connection = getattr(config, "blog_manager", {}).get(project)
+            if connection is None:
+                raise KeyError("Blog Manager")
+            query, offset = data.get("query", ""), data.get("offset", 0)
+            if not isinstance(query, str) or len(query) > 150 or type(offset) is not int or not 0 <= offset <= 10000:
+                raise ValueError("Invalid page search")
+            try:
+                return asyncio.run(list_pages(connection, query, offset))
+            except Exception:
+                return {"error": "Blog Manager lookup failed. Check service authorization and availability."}
         if operation == "turn":
             key, prompt, model = (data.get(field) for field in ("key", "prompt", "model"))
             resource = data.get("resource", "workspace")

@@ -135,12 +135,16 @@ async function refresh() {
   if (state.epoch === epoch) {
     render(result.turns, result.memory, result.events, result.daily_attempt_limit);
     renderArtifacts(result, project);
+    element("blog-manager").hidden = !result.blog_manager_enabled;
   }
 }
 
 async function select(project) {
   state.project = project.id;
   state.epoch++;
+  element("blog-pages").replaceChildren();
+  element("blog-next").hidden = true;
+  element("branch").textContent = "";
   element("project-title").textContent = project.title;
   element("thread").replaceChildren();
   delete element("thread").dataset.signature;
@@ -171,6 +175,35 @@ element("login").onsubmit = async event => {
     if (state.projects.length) await select(state.projects[0]);
   } catch (error) { status(error.message); }
 };
+
+let blogQuery = "", blogOffset = 0;
+
+async function blogSearch(query, offset) {
+  const { epoch, project } = state;
+  const results = element("blog-pages");
+  const next = element("blog-next");
+  next.hidden = true;
+  try {
+    const result = await api(endpoint("blog-manager", project), { query, offset });
+    if (epoch !== state.epoch) return;
+    if (result.error) throw Error(result.error);
+    blogQuery = query;
+    blogOffset = offset;
+    results.replaceChildren(...result.items.map(page =>
+      node("li", (page.title || page.slug || page.id) + " · " + (page.status || "Unknown") +
+        " · " + (page.path || "Page " + page.id))));
+    if (!result.items.length) results.append(node("li", "No pages found"));
+    next.hidden = !result.has_more;
+  } catch (error) {
+    if (epoch === state.epoch) results.replaceChildren(node("li", error.message));
+  }
+}
+
+element("blog-search").onsubmit = event => {
+  event.preventDefault();
+  void blogSearch(element("blog-query").value, 0);
+};
+element("blog-next").onclick = () => void blogSearch(blogQuery, blogOffset + 20);
 
 element("github").onclick = async () => {
   const label = element("branch");

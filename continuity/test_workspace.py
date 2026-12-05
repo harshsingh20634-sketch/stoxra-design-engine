@@ -6,6 +6,7 @@ import tempfile
 import unittest
 from uuid import uuid4
 
+from continuity.blog_manager import public_page_metadata
 from continuity.server import application, work_once
 from continuity.workspace import Conflict, Workspace, assemble
 
@@ -20,7 +21,17 @@ class TestWorkspace(unittest.TestCase):
         self.db.init()
         self.project = str(uuid4())
         self.db.project("alice", self.project, "Private")
+        self.addCleanup(self.remove_project)
         self.models = {"test": {"input_budget": 3500, "output": 128}}
+
+    def remove_project(self):
+        self.db.query("""
+            DELETE FROM workspace_events WHERE turn_id IN
+                (SELECT id FROM workspace_turns WHERE project=?)
+            """, self.project)
+        for table in ("workspace_approvals", "workspace_artifacts", "workspace_memory", "workspace_turns"):
+            self.db.query(f"DELETE FROM {table} WHERE project=?", self.project)
+        self.db.query("DELETE FROM workspace_projects WHERE id=?", self.project)
 
     def enqueue(self, key, prompt="Review rules"):
         return self.db.enqueue(self.project, key, "blog:example", prompt, "test")
@@ -100,6 +111,16 @@ class TestWorkspace(unittest.TestCase):
         self.assertEqual(self.db.approvals(self.project)[0]["current"], 0)
         with self.assertRaises(Conflict):
             self.db.approve("alice", self.project, resource, 1, updated)
+
+    def test_blog_metadata_strips_untrusted_page_body(self):
+        observed = public_page_metadata({"items": [{
+            "id": 632, "status": "published", "path": "/example",
+            "html": "<script>untrusted()</script>", "css": "html{}",
+        }], "page": {"hasMore": True}})
+        self.assertEqual(observed, {
+            "items": [{"id": 632, "status": "published", "path": "/example"}],
+            "has_more": True,
+        })
 
     def test_http_project_authorization(self):
         test = self

@@ -40,6 +40,15 @@
       <label>Context utilization <meter id="budget" min="0" max="100" value="0"></meter></label>
       <p id="usage"></p>
       <details><summary>GitHub</summary><p><a href="https://github.com/harshsingh20634-sketch/stoxra-design-engine/tree/feature/continuity-engine-v1">Feature branch</a></p><button id="github">Check branch</button><p id="branch" role="status"></p></details>
+      <details id="blog-manager" hidden>
+        <summary>Blog Manager</summary>
+        <form id="blog-search">
+          <label>Page title or slug <input id="blog-query" maxlength="150"></label>
+          <button>Search pages</button>
+        </form>
+        <ul id="blog-pages"></ul>
+        <button id="blog-next" hidden>More pages</button>
+      </details>
       <details><summary>Execution history</summary><ul id="events"></ul></details>
       <details><summary>Artifacts</summary><div id="artifacts"></div></details>
       <details><summary>Preview approvals</summary><div id="approvals"></div></details>
