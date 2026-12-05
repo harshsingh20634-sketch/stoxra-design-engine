@@ -17,3 +17,29 @@ jobs:
       - run: git diff --exit-code
       - run: node --test tests/math.test.js
       - run: python tests/catalog_test.py
+      - run: python -m unittest discover -s continuity -v
+  continuity-postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: continuity
+          POSTGRES_PASSWORD: continuity-test-only
+          POSTGRES_DB: continuity_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U continuity -d continuity_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r continuity/requirements-postgres.txt
+      - run: python -m unittest discover -s continuity -v
+        env:
+          STOXRA_TEST_POSTGRES: postgresql://continuity:continuity-test-only@localhost/continuity_test
